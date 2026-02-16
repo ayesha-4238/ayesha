@@ -1,0 +1,6 @@
+
+{
+  "name": "BMI Calculator with Morphing Stick Figure",
+  "description": "A responsive BMI calculator that calculates your Body Mass Index and displays the result with a fun, morphing stick figure animation that reacts to your BMI category.",
+  "requestFramePermissions": []
+}
